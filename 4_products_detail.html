@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Detail</title>
+    <style>
+
+        .container{
+            width: 100%;
+            height: 4728px;
+            border: 1px solid black;
+            flex-direction: column;
+        }
+        .part1{
+            width: 100%;
+            height: 88px;
+            flex-direction: row;
+            display: flex;
+            align-items: center;
+            border: 1px solid #b5b5b5;
+        }
+        .Cyber{
+            width: 220px;
+            height: 88px;
+            justify-content: right;
+            padding-right: 30px;
+            align-items: center;
+            font-size: 20px;
+            display: flex;
+        }
+        .item0{
+            padding-right: 100px;
+        }
+        .Search{
+            width: 352px;
+            height: 56px;
+            background-color: #f5f5f5;
+            align-items: center;
+            display: flex;
+            border-radius: 10px;
+            padding-left: 20px;
+            color: gray;
+        }
+        .links{
+            width: 400px;
+            height: 88px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            font-size: 15px;
+        }
+        .item{
+            margin-left: 25px;
+            color: gray;
+        }
+        .item4{
+            color: black;
+        }
+        .ikon{
+            width: 210px;
+            height: 88px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+        }
+        .item2{
+            margin-right: 25px;
+        }
+        .mobil_ikon{
+            display: none;
+        }
+        .part2{
+            width: 1190px;
+            height: 104px;
+            display: flex;
+            padding-left: 50px;
+        }
+        .item5{
+            color: gray;
+            font-size: 18px; font-weight: 500px;
+            padding-left: 20px; display: flex;
+            justify-content: left; align-self: center; text-align: left;
+        }
+        .item6{
+            color: black;
+            font-size: 18px; font-weight: 500px;
+            padding-left: 20px; display: flex;
+            justify-content: left; align-self: center; text-align: left;
+        }
+        .part3{
+            width: 1240px;
+            height: 896px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .part3_1{
+            width: 536px;
+            height: 516px;
+            display: flex; 
+            margin-right: 20px;
+        }
+        .phone_small{
+            width: 122px;
+            height: 516px;
+            display: flex;
+            flex-direction: column; justify-content: center;
+            text-align: center; align-items: center;
+        }
+        .phone_big{
+            width: 414px;
+            height: 516px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .item7{ 
+            width: 75px;
+            height: 93px;
+            display: flex;
+            padding-bottom: 10px;
+        }
+        .item8{
+            width: 46px;
+            height: 93px;
+            display: flex;
+            padding-bottom: 10px;
+        }
+        .item9{
+            width: 35px;
+            height: 93px;
+            display: flex;
+        }
+        .item10{
+            width: 510px;
+            height: 530px;
+            display: flex;
+        }
+        .part3_2{
+            width: 536px;
+            height: 672px;
+            display: flex;
+            flex-direction: column;
+        }
+        .banner{
+            width: 536px;
+            height: 112px;
+            display: flex;
+            flex-direction: column;
+        }
+        .banner1{
+            width: 536px;
+            height: 56px;
+            display: flex;
+            justify-content: left; text-align: left;
+            align-items: center; 
+        }
+        .item11{
+            font-size: 40px; font-weight: bold;
+        }
+        .banner2{
+            width: 536px;
+            height: 54px;
+            display: flex;
+            flex-direction: row; justify-content: left;
+            text-align: left; align-items: center;
+        }
+        .item12{
+            font-size: 32px; 
+        }
+        .item13{
+            font-size: 24px; color: gray; text-decoration: line-through; padding-left: 15px;
+        }
+        .space1{
+            width: 536px; height: 20px;
+        }
+        .big_part{
+            width: 536px;
+            height: 368px;
+            display: flex; flex-direction: column;
+        }
+        .select_color{
+            width: 536px; height: 32px;
+            display: flex;
+            justify-content: left; text-align: left; align-items: center;
+        }    
+        .item14{
+            font-size: 20px;
+        }    
+        .black{
+            width: 32px; height: 32px; background-color: black; 
+            border-radius: 50px; margin-left: 10px;
+        }
+        .purple{
+            width: 32px; height: 32px; background-color: #781DBC; 
+            border-radius: 50px; margin-left: 10px;
+        }
+        .red{
+            width: 32px; height: 32px; background-color: #E10000 ; 
+            border-radius: 50px; margin-left: 10px;
+        }
+        .yellow{
+            width: 32px; height: 32px; background-color: #E1B000; 
+            border-radius: 50px;  margin-left: 10px;
+        }
+        .gray{
+            width: 32px; height: 32px; background-color: #E8E8E8 ; 
+            border-radius: 50px;  margin-left: 10px;
+        }
+        .gb{
+            width: 536px; height: 48px;
+            flex-direction: row; display: flex;
+        }
+        .gb1{
+            width: 122px; height: 48px; border: 1px solid #D5D5D5; 
+            border-radius: 9px; margin-right: 15px; color: #D5D5D5;
+        }
+        .gb2{
+            width: 122px; height: 48px; border: 1px solid #D5D5D5; 
+            border-radius: 9px; margin-right: 15px; color: #6F6F6F;
+        }
+        .gb3{
+            width: 122px; height: 48px; border: 1px solid #D5D5D5; 
+            border-radius: 9px; margin-right: 15px; color: #6F6F6F;
+        }
+        .gb4{
+            width: 122px; height: 48px; 
+            border-radius: 9px; margin-right: 15px; color: black;
+        }
+        .space2{ 
+            width: 536px; height: 10px;
+        }
+        .all_box{
+            width: 536px; height: 144px;
+            flex-direction: row; display: flex;
+        }
+        .box_first{
+            width: 352px; height: 144px ;
+            flex-direction: row; display: flex;
+        }
+        .box1{
+            width: 168px; height: 144px;
+            margin-right: 16px; flex-direction: column;
+        }
+        .box2{
+            width: 168px; height: 144px;
+            flex-direction: column;
+        }
+        .box_item{
+            width: 168px; height: 64px;
+            margin-bottom: 8px; border-radius: 9px ;
+            background-color: #F4F4F4; justify-content: center; 
+            text-align: center; align-items: center;
+            display: flex; flex-direction: row;
+        }
+        .box_second{
+            width: 168px; height: 144px ; 
+            flex-direction: column; margin-left: 16px;
+        }
+        .item15{
+            width: 24px; height: 24px; 
+        }
+        .item16{
+            font-size: 14px;
+        }
+        .words{
+            width: 536px; height: 80px; 
+            color: #6C6C6C; font-size: 15px;
+            justify-content: left; text-align: left; align-items: center;
+        }
+        .button{
+            width: 536px; height: 56px; 
+            justify-content: space-between; display: flex;
+            flex-direction: row;
+        }
+        .button1{
+            width: 260px; height: 56px;
+            border-radius: 9px;
+        }
+        .button2{
+            width: 260px; height: 56px; 
+            border-radius: 9px; background-color: black; color: white;
+        }
+        .info{
+            width: 536px; height: 56px; 
+            margin-top: 16px; flex-direction: row; display: flex;
+        }
+        .info_item{
+            width: 178px; height: 56px; 
+            flex-direction: row; display: flex;
+        }
+        .part4{
+            width: 1240px; height: 1144px; 
+            justify-content: center; align-items: center ; text-align: center;
+            display: flex;
+            background-color: #FAFAFA;
+        }
+        .part4_small{
+            width: 1000px; height: 984px;  background-color: white;
+        }
+        .Details{
+            width: 1000px; height: 284px;
+            flex-direction: column; display: flex; justify-content: left;
+            align-items: center; text-align: left;
+        }
+        .item18{
+            font-size: 30px; flex-direction: column;
+            display: flex; justify-content: left;
+            align-items: center; text-align: left; margin-right: 850px;
+        }
+        .item19{
+            font-size: 15px;
+            color: gray;
+        }
+        .screen_cpu{
+            width: 1000px; height: 535px; display: flex; 
+            flex-direction: column; margin-top: 30px;
+        }
+        .screen{
+            width: 1000px; height: 375px; display: flex; 
+            flex-direction: column;
+        }
+        .cpu{
+            width: 1000px; height: 130px; display: flex; 
+            flex-direction: column; margin-top: 30px;
+        }
+        .button3{
+            width: 1000px; height: 80px ; display: flex ; 
+            margin-top: 50px; justify-content: center; align-items: center; text-align: center;
+        }
+        .screen1{
+            width: 1000px; height: 30px ; justify-content: left; 
+            align-items: center ; text-align: left; display:  flex; 
+        }
+        .item20{
+            margin-left: 20px; font-size: 20px; font-weight: 500px; display: flex;
+        }
+        .screen2{
+            width: 1000px; height: 45px;  justify-content: space-between;
+            display: flex; border-bottom: 1px solid #CDCDCD; 
+        }
+        .item21{
+            font-size: 16px; margin-left: 20px;
+        }
+        .item22{
+            font-size: 16px; margin-right: 20px;
+            justify-content: right; text-align: right; align-items: center;
+        }
+        .screen3{
+            width: 1000px; height: 120px;  justify-content: space-between; flex-direction: row; 
+            display: flex ; border-bottom: 1px solid #CDCDCD; 
+        }
+        .item23{
+            width: 208px; height: 48px;
+        }
+        .item24{
+            display: none;
+        }
+        .item25{
+            display: none;
+        }
+        .part5{
+            width: 1240px; height: 1336px; 
+            justify-content: center; align-items: center; text-align: center;
+            display: flex; flex-direction: column;
+        }
+        .part5_1{
+            width: 1000px; height: 384px;
+            margin-bottom: 30px; flex-direction: column;
+        }
+        .part5_2{
+            width: 1000px; height: 744px;  flex-direction: column;
+        }
+        .reiews{
+            width: 1000px; height: 32px;  display: flex;
+            justify-content: left; text-align: left ; align-items: center;
+        }
+        .item27{
+            font-size: 24px; font-weight: 500px; display: flex;
+        }
+        .scroing{
+            width: 1000px; height: 192px; 
+            flex-direction: row; display: flex;
+        }
+        .scroing1{
+            width: 184px; height: 192px; 
+        }
+        .space3{
+            height: 48px;
+        }
+        .scroing2{
+            width: 795px; height: 192px;  display: flex;
+            flex-direction: column; margin-left: 15px;
+        }
+        .excellent{
+            width: 800px; height: 16px;  flex-direction: row; display: flex;
+            justify-content: space-between; align-items: center; text-align: center;
+        }
+        .good{
+            width: 795px; height: 16px;  flex-direction: row; display: flex;
+            justify-content: space-between; align-items: center; text-align: center;
+        }
+        .average{
+            width: 795px; height: 16px; flex-direction: row; display: flex;
+            justify-content: space-between; align-items: center; text-align: center;
+        }
+        .below_average{
+            width: 795px; height: 16px; flex-direction: row; display: flex;
+            justify-content: space-between; align-items: center; text-align: center;
+        }
+        .poor{
+            width: 795px; height: 16px; flex-direction: row; display: flex;
+            justify-content: space-between; align-items: center; text-align: center;
+        }
+        .space4{
+            height: 28px;
+        }
+        .item28{
+            font-size: 18px; font-weight: 500; display: flex; 
+        } 
+        .item29{
+            width: 600px; height: 5px; margin-left: 50px;
+        }
+        .item31{
+            width: 600px; height: 5px; margin-left: 70px;
+        }
+        .item32{
+            width: 600px; height: 5px; margin-left: 45px;
+        }
+        .item33{
+            width: 600px; height: 5px; margin-left: 0px;
+        }
+        .item34{
+            width: 600px; height: 5px; margin-left: 70px;
+        }
+        .item30{
+            font-size: 16px; color: gray;
+        }
+        .leave_comment{
+            width: 1000px; height: 64px; border: 1px solid gray; border-radius: 9px; 
+            justify-content: left; text-align: left; align-items: center; display: flex; 
+        }
+        .item35{
+            font-size: 14px; font-weight: 400; color: gray; margin-left: 30px;
+        }
+        .comment1{
+            width: 1000px; height: 208px; 
+            display: flex; background-color: #FAFAFA; flex-direction: row;
+            justify-content: center; align-items: center; text-align: center;
+            border-radius: 9px;
+        }
+        .picture1{
+            width: 70px; height: 160px; 
+             
+        }
+        .item36{
+            width: 56px; height: 56px; margin-top: 20px;
+        }
+        .grace{
+            width: 900px; height: 160px;  justify-content: left;
+            text-align: left; align-items: center; display: flex; flex-direction: column;
+        }
+        .item37{
+            font-size: 17px; font-weight: 700; margin-right: 780px;
+        }
+        .item38{
+            width: 116px; height: 24px ;  margin-right: 760px; display: flex;
+        }
+        .item39{
+            font-size: 15px; font-weight: 500; color: gray;
+        }
+        .comment2{
+            width: 1000px; height: 180px; 
+            display: flex; background-color: #FAFAFA; flex-direction: row;
+            justify-content: center; align-items: center; text-align: center;
+            margin-top: 12px; border-radius: 9px;
+        }
+        .picture2{
+            width: 70px; height: 132px;
+        }
+        .ronald{
+            width: 900px ; height: 132px;  justify-content: left;
+             text-align: left; align-items: center; display: flex; flex-direction: column;
+        }
+        .item40{
+            font-size: 17px; font-weight: 700; margin-right: 750px;
+        }
+        .item41{
+            font-size: 15px; font-weight: 500; color: gray;
+        }
+        .comment3{
+            width: 1000px; height: 256px;  display: flex;
+            flex-direction: row; justify-content: center ; align-items: center; 
+            text-align: center; margin-top: 12px; background-color: #FAFAFA;
+            border-radius: 9px;
+        } 
+        .picture3{
+            width: 70px; height: 208px;  display: flex;
+        }
+        .darcy{
+            width: 900px; height: 208px;
+            display: flex; flex-direction: column;
+        }
+        .darcy1{
+            width: 900px; height: 120px; display: flex; 
+            flex-direction: column ; justify-content: left; text-align: left; 
+            align-items: center;
+        }
+        .darcy2{
+            width: 900px; height: 88px;  display: flex;
+            flex-direction: row;
+        }
+        .item42{
+            font-size: 17px; font-weight: 700; margin-right: 790px;
+        }
+        .item43{
+            font-size: 15px; font-weight: 500; color: gray;
+        }
+        .evidence{
+            width: 105px; height: 80px; margin-left: 10px ; margin-top: 10px;
+        }
+        .button4{
+            width: 1000px; height: 48px; 
+            justify-content: center; align-items: center ; text-align: center;
+            margin-top: 10px;
+        }
+        .item44{
+            width: 208px; height: 48px;
+        }
+        .scroing11{
+            display: none;
+        }
+        .part6{
+            width: 1240px; height: 656px; 
+            justify-content: center; align-items: center; text-align: center;
+            display: flex; flex-direction: column;
+        }
+        .part6_1{
+            width: 1000px; height: 32px; 
+            display: flex; justify-content: left ; text-align: left; align-items: center; 
+        }
+        .item45{
+            font-size: 24px; font-weight: 500;
+        }
+        .part6_2{
+            width: 1000px; height: 432px;
+            margin-top: 32px; flex-direction: row ; display: flex;
+        }
+        .product_first{
+            width: 492px; height: 432px; 
+            flex-direction: row; display: flex;
+        }
+        .product_second{
+            width: 492px; height: 432px; 
+            flex-direction: row; display: flex; margin-left: 16px;
+        }
+        .product1{
+            width: 238px ; height: 432px; display: flex;
+            justify-content: center; align-items: center ; text-align: center ;
+            flex-direction: column; border-radius: 9px; background-color: #F6F6F6;
+        }
+        .product2{
+            width: 238px; height: 432px; display: flex;
+            margin-left: 16px; justify-content: center; align-items: center ;
+            text-align: center ; flex-direction: column; border-radius: 9px;
+            background-color: #F6F6F6;
+        }
+        .item46{
+            width: 160px; height: 160px; 
+        }
+        .item47{
+            font-size: 16px ; font-weight: 500 ;
+        }
+        .item48{
+            font-size: 24px; font-weight: 600;
+        }
+        .button5{
+            width: 183px; height: 48px;
+        }
+        .part7{
+        width: 100%;
+        height: 504px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background-color: black;
+    }
+    .all_footer{
+        width: 90%;
+        height: 256px;
+        display: flex;
+        flex-direction: row;
+    }
+    .space8{
+        width: 90%;
+        height: 50px;
+        display: flex;
+    }
+    .social_media{
+        width: 90%;
+        height: 50px;
+        flex-direction: row; justify-content: left;
+        text-align: left;
+        align-items: center;
+    }
+    .item55{
+        width: 18px;
+        height: 18px;
+        padding: 20px;
+    }
+    .footer_1{
+        width: 40%;
+        height: 256px;
+        display: flex;
+        flex-direction: column;
+        justify-content: left; text-align: left;
+    }
+    .footer_2{
+        width: 30%;
+        height: 256px;
+        display: flex;flex-direction: column;
+        justify-content: left;  text-align: left;
+    }
+    .footer_3{
+        width: 30%;
+        height: 256px;
+        display: flex;flex-direction: column;
+        justify-content: left;  text-align: left;
+    }
+    .item49{
+        font-size: 18px;
+        font-weight: bold;
+        justify-content: left;  text-align: left;
+        display: flex;color: white;
+    }
+    .item50{
+        color: white; font-size: 13px 
+    }
+    .item51{
+        font-size: 18px;
+        font-weight: bold;
+        display: flex;justify-content: left;  text-align: left;color: white;
+    }
+    .item52{
+        font-size: 13px ;color: white;
+    }
+    .item53{
+        font-size: 18px;
+        color: white;
+        font-weight: bold;
+    }
+    .item54{
+        color: white;
+        font-size: 13px;
+    }
+
+        
+        @media (max-width: 768px){
+
+            .container{
+                width: 470px; height: 6200px; display: flex;
+                justify-content: center ; text-align: center; align-items: center;
+            }
+            .Cyber{
+                justify-content: left;
+                display: flex;
+                padding-left: 20px;
+            }
+            .Search{
+                display: none;
+            }
+            .links{
+                display: none;
+            }
+            .ikon{
+                display: none;
+            }
+            .mobil_ikon{
+                width: 500px ;
+                height: 88px;
+                display: flex;
+                justify-content: right;
+                align-items: center;
+            }
+            .item3{
+                display: flex;
+                justify-content: right; 
+                align-items: center;
+            }   
+            .part2{
+                display: none;
+            }
+            .part3{
+                width: 470px; height: 1400px; 
+                flex-direction: column; justify-content: center;
+                text-align: center ; align-items: center ; display: flex;
+
+            }
+            .part3_1{
+                width: 450px; height: 427px;
+                display: flex; flex-direction: column; margin-top: 40px;
+                justify-content: center; align-items: center; 
+                text-align: center; margin-left: 20px;
+            }
+            .phone_small{
+                width:450px; height: 90px; 
+                flex-direction: row; display: flex; align-items: center;
+                text-align: center; justify-content: center;
+
+            }
+            .phone_big{
+                width: 450px; height: 360px;  
+                display: flex; 
+            }
+            .item7{
+                width: 75px; height: 66px; display: flex;margin-right: 10px ;
+            }
+            .item8{
+                width: 40px; height: 66px; display: flex;margin-right: 10px ;
+            }
+            .item9{
+                width: 40px; height: 66px; display: flex;margin-right: 10px ;
+            }
+            .item10{
+                width: 300px; height: 329px; display: flex;
+            }
+            .part3_2{
+                width: 450px; height: 912px;
+                display: flex ;
+            }
+            .banner{
+                width: 450px; height: 152px;
+                display: flex;
+            }
+            .banner1{
+                width: 450px; height: 100px ; 
+            }
+            .banner2{
+                width: 450px; height: 52px; 
+            }
+            .big_part{
+                width: 450px; height: 500px; 
+            }
+            .select_color{
+                width: 450px; display: flex;
+            }
+            .gb{
+                width: 450px; display: flex ;
+            }
+            .all_box{
+                width: 450px; height: 230px; flex-direction: column;
+                justify-content: center ; align-items: center; text-align: center;
+            }
+            .box_first{
+                width: 450px; height: 140px; display: flex;
+                flex-direction: row; justify-content: center;
+                align-items: center; text-align: center;
+            }
+            .box1{
+                width: 200px;  height:140px; display: flex;
+            }
+            .box2{
+                width: 200px; height: 140px; display: flex;
+            }
+            .box_item{
+                width: 200px; height: 64px; display: flex;
+            }
+            .box_second{
+                width: 417px; height: 64px; display: flex;
+                flex-direction: row; justify-content: space-between;
+                margin-right: 10px;
+            }
+            .words{
+                width: 450px; height: 100px; font-size: 15px;
+            }
+            .button{
+                width: 450px; height: 128px; display: flex;
+                flex-direction: column; justify-content: center;
+                align-items: center; text-align: center;
+            }
+            .button1{
+                width: 341px; height: 56px; margin-bottom: 10px;
+            }
+            .button2{
+                width: 341px; height: 56px;
+            }
+            .info{
+                width: 450px; height: 130px; display: flex;
+                justify-content: center; align-items: center; text-align: center;
+            }
+            .info_item{
+                width: 120px; height: 130px; justify-content: center;
+                align-items: center; text-align: center; display: flex;
+                flex-direction: column;
+            }
+            .part4{
+                width: 470px; height: 1280px;
+            }
+            .part4_small{
+                width: 450px; height: 1200px;
+            }
+            .item19{
+                display: none;
+            }
+            .item18{
+                display: none;
+            }
+            .item24{
+                display: flex; font-size: 19px; margin-right:25px;
+            }
+            .Details{
+                width: 450px; height: 450px; display: flex;
+            }
+            .item25{
+                width: 450px; height: 120px; display: flex; 
+                justify-content: left;
+                align-items: center; text-align: left;
+            }
+            .item26{
+                font-size: 30px;
+                margin-left: 20px;
+            }
+            .screen_cpu{
+                width: 450px;
+            }
+            .screen{
+                width: 450px;
+            }
+            .cpu{
+                width: 450px;
+            }
+            .screen1{
+                width: 450px;
+            }
+            .screen2{
+                width: 450px;
+            }
+            .screen3{
+                width: 450px;
+            }
+            .button3{
+                width: 450px;
+            }
+            .part5{
+                width: 470px; height: 1750px; flex-direction: column; 
+            }
+            .part5_1{
+                width: 450px; height: 580px; flex-direction: column;
+            }
+            .reiews{
+                width: 450px;
+            }
+            .scroing{
+                flex-direction: column; width: 450px; height: 388px;
+                justify-content: center; text-align: center; align-items: center;
+            }
+            .scroing2{
+                width: 430px;  display: flex; justify-content: center;
+                align-items: center; text-align: center;
+            }
+            .excellent{
+                width: 430px; 
+            }
+            .good{
+                width: 430px;
+            }
+            .average{
+                width: 430px;
+            }
+            .below_average{
+                width: 430px; 
+            }
+            .poor{
+                width: 430px;
+            }
+            .item29{
+                width: 250px; margin-left: 45px;
+            }
+            .item31{
+                width: 260px; margin-left: 75px;
+            }
+            .item32{
+                width: 260px; margin-left: 55px;
+            }
+            .item33{
+                width: 250px; margin-left: 0px;
+            }
+            .item34{
+                width: 260px; margin-left: 80px;
+            }
+            .scroing1{
+                display: none; 
+            }
+            .scroing11{
+                width: 450px ; height: 152px; display: flex;
+                justify-content: center; align-items: center; text-align: center;
+            }
+            .leave_comment{
+                width: 450px;
+            }
+            .part5_2{
+                width: 450px; height: 1000px;
+            }
+            .comment1{
+                width: 450px; height: 350px; flex-direction: row;
+                
+            }
+            .picture1{
+                width: 60px; height: 350px ;
+            }
+            .grace{
+                width: 390px; height: 350px; justify-content: left;
+                align-items: center; text-align: left;
+                display: flex; flex-direction: column;
+            }
+            .item38{
+                display: flex; 
+            }
+            .comment2{
+                width: 450px; height: 250px;
+            }
+            .picture2{
+                width: 60px; height: 250px; 
+            }
+            .ronald{
+                width: 390px; height: 250px; 
+            }
+            .comment3{
+                width: 450px; height: 275px  ;
+            }
+            .picture3{
+                width: 60px; height: 275px;
+            }
+            .darcy{
+                width: 390px; height: 275px;
+            }
+            .darcy1{
+                width: 390px; height: 175px; 
+            }
+            .darcy2{
+                width: 390px; height: 100px ;
+            }
+            .button4{
+                width: 450px;
+            }
+            .item37{
+                margin-right: 290px;
+            }
+            .item38{
+                margin-right: 270px;
+            }
+            .item40{
+                margin-right: 250px;
+            }
+            .item42{
+                margin-right: 290px;
+            }
+            .part6{
+                width: 470px; height: 864px;
+            }
+            .part6_1{
+                width: 450px;  
+            } 
+            .part6_2{
+                width: 450px; height: 750px; flex-direction: column;
+            }
+            .product_first{
+                width: 450px; height: 352px;
+            }
+            .product_second{
+                width: 450px; height: 352px;
+                margin-left: 0px; margin-top: 16px;
+            }
+            .product1{
+                width: 217px; height: 352px;
+            }
+            .product2{
+                width: 217px; height: 352px;
+            }
+            .item46{
+                width: 104px; height: 104px; display: flex;
+            }
+            .button5{
+                width: 140px; height: 48px;
+            }
+            .part7{
+            height: 815px;
+            display: flex; flex-direction: column;
+        }
+        .all_footer{
+            height: 663px; display: flex; flex-direction: column;
+        }
+        .footer_1{
+            height: 100px;
+            width: 100%;
+            flex-direction: column; justify-content: center; 
+            align-items: center;
+            text-align: center;
+        }
+        .footer_2{
+            width: 100%;
+            height: 280px;            
+            flex-direction: column; justify-content: center; 
+            align-items: center;
+            text-align: center;
+        }
+        .footer_3{
+            width: 100%;
+            height: 280px;            
+            flex-direction: column; justify-content: center; 
+            align-items: center;
+            text-align: center;
+        }
+        .social_media{
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+        }
+        .item49{
+            font-size: 22px;
+        }
+        .item50{
+            font-size: 15px;
+        }
+        .item51{
+            font-size: 22px;
+        }
+        .item52{
+            font-size: 15px;
+        }
+        .item53{
+            font-size: 22px ;
+        }
+        .item54{
+            font-size: 15px;
+        }
+        .item55{
+            width: 25px;
+            height: 25px;
+        }
+
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class = container >
+
+        <div class = part1 >
+            <div class = Cyber >
+                <p class = item0>cyber</p>
+            </div>
+            <div class = Search >
+                <img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Search.png"/>
+                <a class="item1">search</a>
+            </div>
+            <div class = links>
+                <a class="item4">Home</a> 
+                <a class="item">Abaout</a> 
+                <a class="item">Contact Us</a> 
+                <a class="item">Blog</a> 
+            </div>
+            <div class = ikon>
+                <a class="item2"><img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Favorite_duotone.png"/></a>
+                <a class="item2"><img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Cart1.png"/></a>
+                <a class="item2"><img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\User.png"/></a>
+            </div>
+            <div class = mobil_ikon>
+                <a class="item3"><img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Burger.png"/></a>
+            </div>
+        </div>
+
+        <div class = part2>
+            <p class = item5>Home</p>
+            <p class = item5>></p>
+            <p class = item5>Catalog</p>
+            <p class = item5>></p>
+            <p class = item5>Smartphones</p>
+            <p class = item5>></p>
+            <p class = item5>Apple</p>
+            <p class = item5>></p>
+            <p class = item6>iPhone 14 Pro Max</p>
+        </div>
+
+        <div class = part3>
+            
+            <div class = part3_1>
+                <div class = phone_small>
+                    <img class = item7 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\35bbde0c991501fab467b7b89b3d15a3022907d7.png" >
+                    <img class = item8 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\image 61.png" >
+                    <img class = item8 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\image 62.png" >
+                    <img class = item9 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\image 63.png" >
+                </div>
+                <div class = phone_big>
+                    <img class = item10 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\35bbde0c991501fab467b7b89b3d15a3022907d7.png">
+                </div>
+            </div>
+
+            <div class = part3_2>
+                <div class = banner>
+                    <div class = banner1>
+                        <p class = item11>Apple iPhone 14 Pro Max</p>
+                    </div>
+                    <div class = banner2>
+                        <p class = item12>$1399</p>
+                        <p class = item13>$1499</p>
+                    </div>
+                </div>
+                <div class = space1></div>
+                <div class = big_part>
+                    <div class = select_color>
+                        <p class = item14>Select color : </p>
+                        <div class = black></div>
+                        <div class = purple></div>
+                        <div class = red></div>
+                        <div class = yellow></div>
+                        <div class = gray></div>
+                    </div>
+                    <div class = space2></div>
+                    <div class = gb>
+                        <div class = gb1>
+                            <p item15>128GB</p>
+                        </div>
+                        <div class = gb2>
+                            <p item16>256GB</p>
+                        </div>
+                        <div class = gb3>
+                            <p item17>512GB</p>
+                        </div>
+                        <div class = gb4>
+                            <p item18>1TB</p>
+                        </div>
+                    </div>
+                    <div class = space2></div>
+                    <div class = all_box>
+                        <div class = box_first>
+                            <div class = box1>
+                                <div class = box_item>
+                                    <img class = item15 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Screensize.png">
+                                    <p class = item16>Screen size <br> 6.7"</p>
+                                </div>
+                                <div class = box_item>
+                                    <img class = item15 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\smartphone-rotate-2-svgrepo-com 2.png">
+                                    <p class = item16> Main camera <br>48-12-12 MP</p>
+                                </div>
+                            </div>
+                            <div class = box2>
+                                <div class = box_item>
+                                    <img class = item15 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\smartphone-rotate-2-svgrepo-com 2 (1).png">
+                                    <p class = item16> CPU <br>Apple A16 Bionic</p>
+                                </div>
+                                <div class = box_item>
+                                    <img class = item15 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\smartphone-rotate-2-svgrepo-com 2.png">
+                                    <p class = item16> Front-camera <br> 12 MP</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class = box_second>
+                            <div class = box_item>
+                                <img class = item15 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\smartphone-rotate-2-svgrepo-com 2 (2).png">
+                                <p class = item16> Number of Cores <br> 6</p>
+                            </div>
+                            <div class = box_item>
+                                <img class = item15 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\smartphone-rotate-2-svgrepo-com 2 (3).png">
+                                <p class = item16> Battery capacity <br> 4323 mAh</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class = space2></div>
+                    <div class = words>
+                        <p>Enhanced capabilities thanks toan enlarged display of 6.7 inchesand work without 
+                        <br> rechargingthroughout the day. Incredible photosas in weak, yesand in bright lightusing
+                        <br> the new systemwith two cameras more...</p>
+                    </div>
+                </div>
+                <div class = button>
+                    <div class = button1>
+                        <h3>Add to Wishlist</h3>
+                    </div>
+                    <div class = button2>
+                        <h3>Add to Card</h3>
+                    </div>
+                </div>
+                <div class = info>
+                    <div class =info_item>
+                        <img class = item17 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Delivery.png">
+                        <p>Free Delivery <br> 1-2 day</p>
+                    </div>
+                    <div class = info_item>
+                        <img class = item17 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Stock.png">
+                        <p>In Stock <br>Today</p>
+                    </div>
+                    <div class = info_item>
+                        <img class = item17 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Guaranteed.png">
+                        <p>Guaranteed <br> 1 year</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class = part4>
+            <div class = part4_small>
+                <div class = Details>
+                    <div class = item25> 
+                        <p class = item26> Details</p>
+                    </div>
+                    <p class = item18 > Details</p>
+                    <p class = item19 >Just as a book is judged by its cover, the first thing you notice when you pick up a modern smartphone is the display. Nothing surprising, 
+                    <br> because advanced technologies allow you to practically level the display frames and cutouts for the front camera and speaker, leaving no room for bold 
+                    <br> design solutions. And how good that in such realities Apple everything is fine with displays. Both critics and mass consumers always praise the quality 
+                    <br> of the picture provided by the products of the Californian brand. And last year's 6.7 -inch Retina panels, which had ProMotion, caused real admiration for many.</p>
+                    <p class = item24>Just as a book is judged by its cover, the first 
+                    <br> thing you notice when you pick up a modern
+                    <br> smartphone is the display. Nothing surprising,
+                    <br> because advanced technologies allow you to 
+                    <br> practically level the display frames and cutouts 
+                    <br> for the front camera and speaker, leaving no room
+                    <br> for bold design solutions. And how good that in 
+                    <br> such realities Apple everything is fine with
+                    <br> displays. Both critics and mass consumers 
+                    <br> always praise the quality of the picture provided 
+                    <br> by the products of the Californian brand. And last
+                    <br> year's 6.7-inch Retina panels, which had
+                    <br> ProMotion, caused real admiration for many.</p>
+                </div>
+                <div class = screen_cpu>
+                    <div class = screen>
+                        <div class = screen1>
+                            <p class = item20>Screen</p>
+                        </div>
+                        <div class = screen2>
+                            <p class = item21>Screen diagonal</p>
+                            <p class = item22>6.7"</p>
+                        </div>
+                        <div class = screen2>
+                            <p class = item21>The screen resolution</p>
+                            <p class = item22>2796x1290</p>
+                        </div>
+                        <div class = screen2>
+                            <p class = item21>The screen refresh rate</p>
+                            <p class = item22>120 Hz</p>
+                        </div>
+                        <div class = screen2>
+                            <p class = item21>The pixel density</p>
+                            <p class = item22>460 ppi</p>
+                        </div>
+                        <div class = screen2>
+                            <p class = item21>Screen type</p>
+                            <p class = item22>OLED</p>
+                        </div>
+                        <div class = screen3>
+                            <p class = item21>Additionally</p>
+                            <p class = item22>Dynamic Island 
+                            <br>Always-On display <br> HDR display <br> True Tone
+                            <br> Wide color (P3)</p>
+                        </div>
+                    </div>
+                    <div class = cpu>
+                        <div class = screen1>
+                            <p class = item20>CPU</p>
+                        </div>
+                        <div class = screen2>
+                            <p class = item21>CPU</p>
+                            <p class = item22>A16 Bionic</p>
+                        </div>
+                        <div class = screen2>
+                            <p class = item21>Number of cores</p>
+                            <p class = item22>6</p>
+                        </div>
+                    </div>
+                </div>
+                <div class = button3>
+                    <img class = item23 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\view.png">
+                </div>
+            </div>
+        </div>
+
+        <div class = part5>
+            <div class = part5_1>
+                <div class = reiews>
+                    <p class = item27>Reviews</p>
+                </div>
+                <div class = space3></div>
+                <div class = scroing>
+
+                    <div class = scroing11>
+                        <img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\1Overall Rating.png" >
+                    </div>
+                    <div class = scroing1>
+                        <img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Overall Rating.png">
+                    </div>
+
+                    <div class = scroing2>
+                        <div class = excellent>
+                            <p class = item28>Excellent</p>
+                            <img class = item29 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\2Slider.png">
+                            <p class = item30>100</p>
+                        </div>
+                        <div class = space4></div>
+                        <div class = good>
+                            <p class = item28>Good</p>
+                            <img class = item31 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\2Slider.png">
+                            <p class = item30>11</p>
+                        </div>
+                        <div class = space4></div>
+                        <div class = average>
+                            <p class = item28>Average</p>
+                            <img class = item32 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\2Slider.png">
+                            <p class = item30>3</p>
+                        </div>
+                        <div class = space4></div>
+                        <div class = below_average>
+                            <p class = item28>Below Avarage</p>
+                            <img class = item33 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\2Slider.png">
+                            <p class = item30>8</p>
+                        </div>
+                        <div class = space4></div>
+                        <div class = poor>
+                            <p class = item28>Poor</p>
+                            <img class = item34 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\2Slider.png">
+                            <p class = item30>1</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class = space3></div>
+                <div class = leave_comment>
+                    <p class = item35>Leave Comment</p>
+                </div>
+            </div>
+
+            <div class = part5_2>
+                <div class = comment1>
+                    <div class = picture1>
+                        <img class =item36 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\User Pic.png">
+                    </div>
+                    <div class = grace>
+                        <p class = item37>Grace Carey</p>
+                        <img class = item38 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Stars.png">
+                        <p class = item39>I was a bit nervous to be buying a secondhand phone from Amazon, but I couldn’t be happier with my purchase!!
+                        I have a pre-paid data plan so <br> I was worried that this phone wouldn’t connect with my data plan, since 
+                        the new phones don’t have the physical Sim tray anymore, but couldn’t <br> have been easier! I bought an 
+                        Unlocked black iPhone 14 Pro Max in excellent condition and everything is PERFECT. It was super easy <br>
+                        to set up and the phone works and looks great. It truly was in excellent condition. Highly recommend!!!🖤</p>
+                    </div>
+                </div>
+                <div class = comment2>
+                    <div class = picture2>
+                        <img class = item36 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\User Pic (1).png" >
+                    </div>
+                    <div class = ronald>
+                        <p class = item40>Ronald Richards</p>
+                        <img class = item38 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Stars.png">
+                        <p class = item41>This phone has 1T storage is durable. Plus all the new iPhones have a C port! Apple is phasing out the current 
+                        ones! (All about the Benjamin’s)  <br> if you  want a phone that’s going to last grab an iPhone 14 pro max and get several cords and plugs.</p>
+                    </div>
+                </div>
+                <div class = comment3>
+                    <div class = picture3>
+                        <img class = item36 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\User Pic (2).png" >
+                    </div>
+                    <div class = darcy>
+                        <div class = darcy1>
+                        <p class = item42>Darcy King</p>
+                        <img class = item38 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Stars.png">
+                        <p class = item43>I might be the only one to say this but the camera  a little funky. Hoping it will change with a software update: otherwise, 
+                        love this phone! Came <br> in great condition</p>
+                        </div>
+                        <div class = darcy2>
+                            <img class = evidence src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Review=Image2.png">
+                            <img class = evidence src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Review=Image1.png">
+                        </div>
+            
+                    </div>
+                </div>
+                <div class = button4>
+                    <img class = item44 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\view.png" >
+                </div>
+            </div>
+        </div>
+
+        <div class = part6>
+            <div class = part6_1>
+                <p class = item45>Related Products</p>
+            </div>
+            <div class = part6_2>
+                <div class = product_first>
+                    <div class = product1>
+                        <img class = item46 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\75e9511b54189b8ee3104a701ea71c524e6521e4.png">
+                        <p class = item47>Apple iPhone 14 Pro 512GB <br> Gold (MQ233)</p>
+                        <p class = item48>$1437</p>
+                        <img class = button5 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Button.png">
+                    </div>
+                    <div class = product2>
+                        <img class = item46 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\862f3bde7875d13ee02e9b629cda7dc570b6e510.png">
+                        <p class = item47>AirPods Max <br> Silver</p>
+                        <p class = item48>$549</p>
+                        <img class = button5 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Button.png">
+                    </div>
+                </div>
+                <div class = product_second>
+                    <div class = product1>
+                        <img class = item46 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\cb39cda1a785d83ac87bef6f733e89566466ab68.png">
+                        <p class = item47>Apple Watch Series 9 GPS 41mm <br> Starlight Aluminium Case</p>
+                        <p class = item48>$399</p>
+                        <img class = button5 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Button.png">
+                    </div>
+                    <div class = product2>
+                        <img class = item46 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\91a91f9fa51ffe2dcd3c8c730f33e506dd49f245.png">
+                        <p class = item47>Apple iPhone 14 Pro 1TB <br> Gold (MQ2V3)</p>
+                        <p class = item48>$1499</p>
+                        <img class = button5 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Button.png">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class = part7>
+            <div class = all_footer>
+                <div class = footer_1>
+                    <p class = item49>cyber</p>
+                    <p class = item50>We are a residential interior design firm located 
+                    <br> in Portland. Our boutique-studio offers more than</p>
+                </div>
+                <div class = footer_2>
+                    <p class = item51>Services</p>
+                    <p class = item52>Bonus program <br> <br>
+                    Gift cards <br> <br>
+                    Credit and payment <br> <br>
+                    Service contracts <br> <br>
+                    Non-cash account <br> <br>
+                    Payment</p>
+                </div>
+                <div class = footer_3>
+                    <p class = item53>Assistance to the buyer</p>
+                    <p class = item54>Find an order <br> <br>
+                    Terms of delivery <br> <br>
+                    Exchange and return of goods <br> <br>
+                    Guarantee <br> <br>
+                    Frequently asked questions <br> <br>
+                    Terms of use of the site</p>
+                </div>
+            </div>
+            <div class = space8></div>
+            <div class = social_media>
+                <img class = item55 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Twitter.png" >
+                <img class = item55 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Facebook.png" >
+                <img class = item55 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Tiktok.png" >
+                <img class = item55 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Instagram.png" >
+            </div>
+
+        </div>
+
+
+
+
+    </div>
+</body>
+</html>

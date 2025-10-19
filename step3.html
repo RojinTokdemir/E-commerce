@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 3</title>
+
+    <style>
+        .container{
+            width: 100%;
+            height: 1464px;
+            border: 1px solid black;
+            flex-direction: column;
+        }
+        .part1{
+            width: 100%;
+            height: 88px;
+            border: 1px solid #b5b5b5;
+            flex-direction: row;
+            display: flex;
+            align-items: center;
+        }
+        .Cyber{
+            width: 220px;
+            height: 88px;
+            justify-content: right;
+            padding-right: 30px;
+            align-items: center;
+            font-size: 20px;
+            display: flex;
+        }
+        .item0{
+            padding-right: 100px;
+        }
+        .Search{
+            width: 352px;
+            height: 56px;
+            background-color: #f5f5f5;
+            align-items: center;
+            display: flex;
+            border-radius: 10px;
+            padding-left: 20px;
+            color: gray;
+        }
+        .links{
+            width: 400px;
+            height: 88px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            font-size: 15px;
+        }
+        .item{
+            margin-left: 25px;
+            color: gray;
+        }
+        .item4{
+            color: black;
+        }
+        .ikon{
+            width: 210px;
+            height: 88px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+        }
+        .item2{
+            margin-right: 25px;
+        }
+        .mobil_ikon{
+            display: none;
+        }
+        .part2{
+            width: 1240px; height: 184px; 
+            justify-content: center; text-align: center; align-items: center;
+            display: flex; flex-direction: row;
+        }
+        .location{
+            width: 410px; height: 184px; 
+            flex-direction: row; display: flex; align-items: center;
+            text-align: center; justify-content: center; 
+        }
+        .location_different{
+            width: 410px; height: 184px;
+            flex-direction: row; text-align: center; align-items: center;
+            display: flex; justify-content: center;
+        }
+        .step1{
+            width: 160px; height: 40px; 
+            flex-direction: row; display: flex;
+        }
+        .box1{
+            width: 30px; height: 40px; 
+            justify-content: center; align-items: center; text-align: center;
+            display: flex;
+        }
+        .box2{
+            width: 130px; height: 40px;
+            justify-content: right; flex-direction: column;
+            text-align: right; align-items: center; display: flex;
+        }
+        .item5{
+            width: 24px; height: 24px; display: flex;
+        }
+        .box2_1{
+            width: 130px; height: 15px; 
+            justify-content: left; align-items: center; text-align: left;
+            display: flex;
+        }
+        .box2_2{
+            width: 130px; height: 25px; 
+            justify-content: left; align-items: center; text-align: left;
+            display: flex;
+        }
+        .item6{
+            font-size: 14px; font-weight: 500; margin-left: 10px;
+        }
+        .item7{
+            font-size: 19px; font-weight: 500; margin-left: 10px;
+        }
+        .item8{
+            font-size: 14px; font-weight: 500; margin-left: 10px;
+            color: gray;
+        }
+        .item9{
+            font-size: 19px; font-weight: 500; margin-left: 10px;
+            color: gray;
+        }
+        .part3{
+            width: 1240px; height: 800px;
+            display: flex;
+            flex-direction: row; 
+            justify-content: center; text-align: center; align-items: center;
+        }
+        .part3_1{
+            width: 512px; height: 704px; 
+            border: 1px solid #EBEBEB;
+            display: flex ; border-radius: 9px;
+            flex-direction: column;
+            justify-content: center; align-items: center;
+            text-align: center;
+        }
+        .part3_2{
+            width: 512px; height: 704px;
+            display: flex; flex-direction: column;
+            margin-left: 30px;
+        }
+        .summary{
+            width: 464px; height: 20px;
+            display: flex; justify-content: left;
+            text-align: left; align-items: center;
+            margin-bottom: 15px;
+        }
+        .item10{
+            font-size: 22px; font-weight: 600;
+        }
+        .all_product{
+            width: 464px; height: 264px;
+            display: flex; flex-direction: column; 
+        }
+        .product{
+            width: 464px; height: 72px; 
+            border-radius: 9px; background-color: #F6F6F6;
+            margin-bottom: 16px ; justify-content: center;
+            align-items: center; text-align: center; display: flex;
+            flex-direction: row;
+        }
+        .product1{
+            width: 70px;
+            height: 72px;
+            justify-content: center; align-items: center ;
+            text-align: center;
+            display: flex;
+        }
+        .product2{
+            width: 394px;
+            height: 72px; justify-content: space-between;
+            align-items: center; text-align: center; 
+            display: flex;
+        }
+        
+        .mobil_payment{
+            width: 464px; height: 148px;
+            flex-direction: column; display: flex; 
+            justify-content: left; align-items: center;
+            text-align: left;
+        }
+        .address{
+            width: 464px; height: 72px;
+            margin-bottom: 16px;
+            justify-content: left; text-align: left;
+            align-items: center; display: flex;
+            flex-direction: column;
+        }
+        .shipment{
+            width: 464px; height: 60px; 
+            flex-direction: column;
+            justify-content: left; text-align: left; align-items: center; display: flex;
+        }
+        .subtotal{
+            width: 464px; height: 32px; 
+            margin-top: 25px; justify-content: space-between;
+            text-align: center; align-items: center; display: flex;
+            
+        }
+        .item11{
+            width: 40px; height: 40px;
+        }
+        .item12{
+            font-size: 16px; font-weight: 500;
+            margin-left: 10px;
+        }
+        .item13{
+            font-size: 16px; font-weight: 700;
+            margin-right: 10px;
+        }
+        .item14{
+            font-size: 14px;
+            font-weight: 500; color: #545454;
+        }
+        .item15{
+            font-size: 16px; font-weight: 400; color: black;
+        }
+        .address1{
+            height: 36px; display: flex;
+            width: 464px; 
+        }
+        .shipment1{
+            height: 30px;
+            width: 464px;  display: flex;
+        }
+        .item16{
+            font-size: 16px; font-weight: 500; 
+        }
+        .item17{
+            font-size: 16px; font-weight: 400; color: #545454;
+        }
+        .item18{
+            font-size: 16px; font-weight: 600;
+        }
+        .payment{
+            width: 512px; height: 16px; justify-content: left;
+            align-items: center; text-align: left; display: flex;
+        }
+        .item20{
+            font-size: 20px ; font-weight:  700;
+        }
+        .payment_options{
+            width: 512px; height: 32px; display: flex; justify-content: left;
+            text-align: left; align-items: center ; margin-top: 16px;
+        }
+        .item21{
+            font-size: 16px ; font-weight: 500; color: black; text-decoration: underline;
+        }
+        .item22{
+            font-size: 16px; font-weight: 500; color: #717171;
+            margin-left: 50px;
+        }
+        .credit_card{
+            width: 337px; height: 190px; 
+            justify-content: left; text-align: left; 
+            display: flex;
+            margin-top: 32px; margin-bottom: 32px;
+        }
+        .options{
+            width: 512px; height: 48px; border: 1px solid #cecece;
+            border-radius: 9px; display: flex;
+            margin-top: 16px;
+        }
+        .options1{
+            width: 512px; height: 48px; border: 1px solid #cecece;
+            border-radius: 9px; display: flex; margin-top: 16px; 
+            flex-direction: row;
+        }
+        .item23{
+            font-size: 14px; font-weight: 400; color: #979797;
+            margin-left: 20px;
+        }
+        .options2{
+            width: 248px; height: 48px; border: 1px solid #cecece;
+            display: flex; border-radius: 9px; 
+        }
+        .options3{
+            width: 248px; height: 48px; border: 1px solid #cecece;
+            display: flex; border-radius: 9px; margin-left: 16px;
+        }
+        .click{
+            width: 512px; height: 24px;  display: flex;
+            margin-top: 32px; justify-content: left; align-items: center; text-align: left ;
+        }
+        .item24{
+            width: 16px; height: 15px;
+        }
+        .item25{ 
+            font-size: 15px; height: 500; margin-left: 10px;
+        }
+        .back_pay{
+            width: 512px; height: 64px; flex-direction: row; 
+            display: flex; justify-content: space-between; margin-top: 65px;
+        }
+        .item26{
+            width: 244px; height: 64px; 
+        }
+        .part4{
+        width: 100%;
+        height: 504px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background-color: black;
+    }
+    .all_footer{
+        width: 90%;
+        height: 256px;
+        display: flex;
+        flex-direction: row;
+    }
+    .space8{
+        width: 90%;
+        height: 50px;
+        display: flex;
+    }
+    .social_media{
+        width: 90%;
+        height: 50px;
+        flex-direction: row; justify-content: left;
+        text-align: left;
+        align-items: center;
+    }
+    .item55{
+        width: 18px;
+        height: 18px;
+        padding: 20px;
+    }
+    .footer_1{
+        width: 40%;
+        height: 256px;
+        display: flex;
+        flex-direction: column;
+        justify-content: left; text-align: left;
+    }
+    .footer_2{
+        width: 30%;
+        height: 256px;
+        display: flex;flex-direction: column;
+        justify-content: left;  text-align: left;
+    }
+    .footer_3{
+        width: 30%;
+        height: 256px;
+        display: flex;flex-direction: column;
+        justify-content: left;  text-align: left;
+    }
+    .item49{
+        font-size: 18px;
+        font-weight: bold;
+        justify-content: left;  text-align: left;
+        display: flex;color: white;
+    }
+    .item50{
+        color: white; font-size: 13px 
+    }
+    .item51{
+        font-size: 18px;
+        font-weight: bold;
+        display: flex;justify-content: left;  text-align: left;color: white;
+    }
+    .item52{
+        font-size: 13px ;color: white;
+    }
+    .item53{
+        font-size: 18px;
+        color: white;
+        font-weight: bold;
+    }
+    .item54{
+        color: white;
+        font-size: 13px;
+    }
+
+        @media (max-width: 768px){
+            .Cyber{
+                justify-content: left;
+                display: flex;
+                padding-left: 20px;
+            }
+            .Search{
+                display: none;
+            }
+            .links{
+                display: none;
+            }
+            .ikon{
+                display: none;
+            }
+            .mobil_ikon{
+                width: 500px ;
+                height: 88px;
+                display: flex;
+                justify-content: right;
+                align-items: center;
+            }
+            .item3{
+                display: flex;
+                justify-content: right; 
+                align-items: center;
+            } 
+            .part2{
+                width: 460px; height: 104px;
+            }
+            .location{
+                width: 232px; height: 104px; justify-content: center;
+                text-align: center; align-items: center; display: flex;
+            }
+            .location_different{
+                display: none;
+            }
+            .part3_1{
+                display: none;
+            }
+            .part3{
+                width: 460px;
+            }
+            .part3_2{
+                width:430px; margin-right: 25px;
+            }
+            .payment{
+                width: 430px;
+            }
+            .payment_options{
+                width: 430px;
+            }
+            .options{
+                width: 430px;
+            }
+            .options1{
+                width: 430px;
+            }
+            .click{
+                width: 430px;
+            }
+            .back_pay{
+                width: 430px;
+            }
+            .item26{
+                width: 200px;
+            }
+        .part4{
+            height: 815px;
+            display: flex; flex-direction: column;
+        }
+        .all_footer{
+            height: 663px; display: flex; flex-direction: column;
+        }
+        .footer_1{
+            height: 100px;
+            width: 100%;
+            flex-direction: column; justify-content: center; 
+            align-items: center;
+            text-align: center;
+        }
+        .footer_2{
+            width: 100%;
+            height: 280px;            
+            flex-direction: column; justify-content: center; 
+            align-items: center;
+            text-align: center;
+        }
+        .footer_3{
+            width: 100%;
+            height: 280px;            
+            flex-direction: column; justify-content: center; 
+            align-items: center;
+            text-align: center;
+        }
+        .social_media{
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+        }
+        .item49{
+            font-size: 22px;
+        }
+        .item50{
+            font-size: 15px;
+        }
+        .item51{
+            font-size: 22px;
+        }
+        .item52{
+            font-size: 15px;
+        }
+        .item53{
+            font-size: 22px ;
+        }
+        .item54{
+            font-size: 15px;
+        }
+        .item55{
+            width: 25px;
+            height: 25px;
+        }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class = container >
+
+        <div class = part1 >
+            <div class = Cyber >
+                <p class = item0>cyber</p>
+            </div>
+            <div class = Search >
+                <img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Search.png"/>
+                <a class="item1">search</a>
+            </div>
+            <div class = links>
+                <a class="item4">Home</a> 
+                <a class="item">Abaout</a> 
+                <a class="item">Contact Us</a> 
+                <a class="item">Blog</a> 
+            </div>
+            <div class = ikon>
+                <a class="item2"><img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Favorite_duotone.png"/></a>
+                <a class="item2"><img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Cart1.png"/></a>
+                <a class="item2"><img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\User.png"/></a>
+            </div>
+            <div class = mobil_ikon>
+                <a class="item3"><img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Burger.png"/></a>
+            </div>
+        </div>
+
+        <div class = part2>
+            <div class = location_different>
+
+                <div class = step1>
+                    <div class = box1>
+                        <img class = item5 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\11Location.png" >
+                    </div>
+                    <div class = box2>
+                        <div class = box2_1>
+                            <p class = item8>Step 1</p>
+                        </div>
+                        <div class = box2_2>
+                            <p class = item9>Address</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class = location>
+                <div class = step1>
+                    <div class = box1>
+                        <img class = item5 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Shipping.png" >
+                    </div>
+                    <div class = box2>
+                        <div class = box2_1>
+                            <p class = item8>Step 2</p>
+                        </div>
+                        <div class = box2_2>
+                            <p class = item9>Shipping</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class = location>
+                <div class = step1>
+                    <div class = box1>
+                        <img class = item5 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\21Payment.png" >
+                    </div>
+                    <div class = box2>
+                        <div class = box2_1>
+                            <p class = item6>Step 3</p>
+                        </div>
+                        <div class = box2_2>
+                            <p class = item7>Payment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class = part3>
+            <div class = part3_1>
+                <div class = summary>
+                    <p class = item10>Summary</p>
+                </div>
+                <div class = all_product>
+                    <div class = product>
+                        <div class = product1>
+                            <img class = item11 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\35bbde0c991501fab467b7b89b3d15a3022907d7.png">
+                        </div>
+                        <div class = product2>
+                        <p class = item12>Apple iPhone 14 Pro Max 128Gb </p>
+                        <p class = item13>$1399</p>
+                        </div>
+                    </div>
+                    <div class = product>
+                        <div class = product1>
+                            <img class = item11 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\862f3bde7875d13ee02e9b629cda7dc570b6e510.png">
+                        </div>
+                        <div class = product2>
+                            <p class = item12>AirPods Max Silver</p>
+                            <p class = item13>$549</p>
+                        </div>
+                    </div>
+                    <div class = product>
+                        <div class  =product1>
+                            <img class = item11 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\cb39cda1a785d83ac87bef6f733e89566466ab68.png">
+                        </div>
+                        <div class = product2>
+                            <p class = item12>Apple Watch Series 9 GPS 41mm</p>
+                            <p class = item13>$399</p>
+                        </div>
+                    </div>
+                </div>
+                <div class = mobil_payment>
+                    <div class = address>
+                        <div class = address1>
+                            <p class = item14>Address</p>
+                        </div>
+                        <div class = address1>
+                            <p class = item15>1131 Dusty Townline, Jacksonville, TX 40322</p>
+                        </div>
+                    </div>
+                    <div class = shipment>
+                        <div class = shipment1>
+                            <p class = item14>Shipment Method</p>
+                        </div>
+                        <div class = shipment1>
+                            <p class = item15>Free</p>
+                        </div>
+                    </div>
+                </div>
+                <div class = subtotal>
+                    <p class =item16>Subtotal</p>
+                    <p class = item16>$2347</p>
+                </div>
+                <div class = subtotal>
+                    <p class = item17>Estimated Tax</p>
+                    <p class = item16>$50</p>
+                </div>
+                <div class = subtotal>
+                    <p class = item17>Estimated shipping & Handling</p>
+                    <p class = item16>$29</p>
+                </div>
+                <div class = subtotal>
+                    <p class = item16>Total</p>
+                    <p class = item18>$2426</p>
+                </div>
+            </div>
+            <div class = part3_2>
+                <div class = payment>
+                    <p class = item20>Payment</p>
+                </div>
+                <div class = payment_options>
+                    <p class = item21>Credit Card</p>
+                    <p class = item22>PayPal</p>
+                    <p class = item22>PayPal Credit</p>
+                </div>
+                <div class = credit_card>
+                    <img src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Credit Card.png">
+                </div>
+                <div class = options>
+                    <p class = item23>Cardholder Name</p>
+                </div>
+                <div class = options>
+                    <p class = item23>Card Number</p>
+                </div>
+                <div class = options1>
+                    <div class = options2>
+                        <p class = item23>Exp.Date</p>
+                    </div>
+                    <div class = options3>
+                        <p class = item23>CVV</p>
+                    </div>
+                </div>
+                <div class = click>
+                    <img class = item24 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Done_round.png" >
+                    <p class = item25>Same as billing address</p>
+                </div>
+                <div class = back_pay>
+                    <img class = item26 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\4321 (2).png">
+                    <img class = item26 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\4321 (1).png" >
+                </div>
+            </div>
+        </div>
+        <div class = part4>
+            <div class = all_footer>
+                <div class = footer_1>
+                    <p class = item49>cyber</p>
+                    <p class = item50>We are a residential interior design firm located 
+                    <br> in Portland. Our boutique-studio offers more than</p>
+                </div>
+                <div class = footer_2>
+                    <p class = item51>Services</p>
+                    <p class = item52>Bonus program <br> <br>
+                    Gift cards <br> <br>
+                    Credit and payment <br> <br>
+                    Service contracts <br> <br>
+                    Non-cash account <br> <br>
+                    Payment</p>
+                </div>
+                <div class = footer_3>
+                    <p class = item53>Assistance to the buyer</p>
+                    <p class = item54>Find an order <br> <br>
+                    Terms of delivery <br> <br>
+                    Exchange and return of goods <br> <br>
+                    Guarantee <br> <br>
+                    Frequently asked questions <br> <br>
+                    Terms of use of the site</p>
+                </div>
+            </div>
+            <div class = space8></div>
+            <div class = social_media>
+                <img class = item55 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Twitter.png" >
+                <img class = item55 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Facebook.png" >
+                <img class = item55 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Tiktok.png" >
+                <img class = item55 src="c:\Users\Rojin TOKDEMİR\OneDrive\Desktop\İCON\E-COMMERCE\Instagram.png" >
+            </div>
+
+        </div>
+
+
+    </div>
+    
+</body>
+</html>
